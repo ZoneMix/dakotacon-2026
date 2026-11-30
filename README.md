@@ -110,3 +110,7 @@ assets/            # Images used in the presentation
 ## License
 
 GPL-3.0 -- see [LICENSE](LICENSE).
+
+## Agent Guidance
+
+- AI coding agents: [AGENTS.md](AGENTS.md)
